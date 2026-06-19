@@ -29,6 +29,7 @@ module com.apptasticsoftware.rssreader {
     requires java.net.http;
     requires java.xml;
     requires java.logging;
+    requires jdk.httpserver;
 
     exports com.apptasticsoftware.rssreader;
     exports com.apptasticsoftware.rssreader.util;
@@ -45,4 +46,7 @@ module com.apptasticsoftware.rssreader {
     exports com.apptasticsoftware.rssreader.module.wfw;
     exports com.apptasticsoftware.rssreader.module.youtube;
     exports com.apptasticsoftware.rssreader.filter;
+
+    opens com.apptasticsoftware.rssreader.internal;
+    opens com.apptasticsoftware.rssreader.internal.stream;
 }
